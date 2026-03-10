@@ -1,7 +1,7 @@
-<main class="overflow-hidden relative flex justify-center items-center h-screen w-screen bg-[#fefefe]">
+<main class="relative flex justify-center items-center min-h-screen w-screen bg-[#fefefe] overflow-hidden">
 
+  <!-- Navbar -->
   <div class="absolute -top-1 w-full h-25 border-b-4 border-gray-300 bg-[#fefefe]" id="navbar">
-
     <div class="absolute inset-0 bg-[#80142a] max-h-25 max-w-full"></div>
     <div class="absolute inset-0 bg-[#5e0e1e] flex max-h-25 max-w-490"
       style="clip-path: polygon(0 0, 11% 1%, 18% 100%, 0% 100%)">
@@ -11,18 +11,29 @@
           stroke-linecap="round" stroke-linejoin="round">
           <path stroke="none" d="M0 0h24v24H0z" fill="none" />
           <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
-          <path
-            d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" />
+          <path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" />
           <path d="M12.5 15.5l2 2" />
           <path d="M15 13l2 2" />
         </svg>
       </a>
     </div>
-
-
   </div>
 
+  <!-- Wave pegado al fondo, en el root -->
+  <svg
+    class="absolute bottom-0 left-0 w-full"
+    style="display: block;"
+    viewBox="0 0 960 300"
+    preserveAspectRatio="none"
+    xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M0 100L26.7 100C53.3 100 106.7 100 160 123C213.3 146 266.7 192 320 210C373.3 228 426.7 218 480 195C533.3 172 586.7 136 640 118C693.3 100 746.7 100 800 110C853.3 120 906.7 148 933.3 162L960 176L960 300L933.3 300C906.7 300 853.3 300 800 300C746.7 300 693.3 300 640 300C586.7 300 533.3 300 480 300C426.7 300 373.3 300 320 300C266.7 300 213.3 300 160 300C106.7 300 53.3 300 26.7 300L0 300Z"
+      fill="#80142a"/>
+  </svg>
+
+  <!-- Contenido de las rutas -->
   <div class="z-10">
     <router-outlet></router-outlet>
   </div>
+
 </main>

@@ -1,0 +1,84 @@
+<div class="w-312 max-w-312 mt-40 mb-10 bg-red-100 border border-gray-300 rounded shadow-lg shadow-gray-400/50 ">
+    <h1 class="text-2xl font-bold bg-[#80142a] text-white p-3 ">Personal Information</h1>
+
+    <div class="grid grid-cols-2 gap-6 w-full mb-4 p-5">
+        <!-- Columna 1 -->
+        <div class="flex flex-col gap-3">
+            <div>
+                <p class="font-bold">Full Name*</p>
+                <input type="text" class="bg-white border border-gray-300 rounded p-2 w-full"
+                    placeholder="Enter your full name">
+            </div>
+            <div class="mb-2.5">
+                <p class="font-bold mb-2">Gender*</p>
+                <div class="flex gap-5">
+                    <div>
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label for="male"> Male</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label for="female"> Female</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="gender" id="other" value="other">
+                        <label for="other"> Other</label>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <p class="font-bold">Phone number*</p>
+                <input type="text" name="phoneNumber" placeholder="Enter your phone number" id="phoneNumber"
+                    class="bg-white border border-gray-300 rounded p-2 w-full">
+            </div>
+        </div>
+
+        <!-- Columna 2 -->
+        <div class="flex flex-col gap-3 ">
+            <div>
+                <p class="font-bold">Date of birth*</p>
+                <input type="date" class="bg-white border border-gray-300 rounded p-2 w-full">
+            </div>
+            <div>
+                <p class="font-bold">Address*</p>
+                <input type="text" name="address" id="address" placeholder="Enter your Address"
+                    class="bg-white border border-gray-300 rounded p-2 w-full">
+            </div>
+            <div>
+                <p class="font-bold">Email*</p>
+                <input type="text" name="email" id="email" placeholder="example@gmail.com"
+                    class="bg-white border border-gray-300 rounded p-2 w-full">
+            </div>
+        </div>
+    </div>
+
+    <h1 class="text-2xl font-bold bg-[#80142a] text-white p-3 ">Emergency Contact Information</h1>
+    <div class="grid grid-cols-3 gap-10 p-5 w-full">
+        <div>
+            <p class="font-bold">Name*</p>
+            <input type="text" name="emergencyContactName" id="emergencyContactName"
+                placeholder="Emergency contact name" class="bg-white border border-gray-300 rounded p-2 w-full mb-4">
+        </div>
+        <div>
+            <p class="font-bold">Relationship*</p>
+            <input type="text" name="emergencyContactRelationship" id="emergencyContactRelationship"
+                placeholder="Emergency contact relationship"
+                class="bg-white border border-gray-300 rounded p-2 w-full mb-4">
+        </div>
+        <div>
+            <p class="font-bold">Phone number*</p>
+            <input type="text" name="emergencyContactPhoneNumber" id="emergencyContactPhoneNumber"
+                placeholder="Emergency contact phone number" class="bg-white border border-gray-300 rounded p-2 w-full">
+        </div>
+    </div>
+    <h1 class="text-2xl font-bold bg-[#80142a] text-white p-3 ">Reason for Consultation</h1>
+    <div class="p-5 w-full">
+        <p class="font-bold mb-2">What symptoms or health problems are you experiencing?*</p>
+        <textarea class="bg-white w-full border border-gray-300"
+            placeholder="Please describe your symptoms or health problems..." rows="10"></textarea>
+    </div>
+    <div class="flex justify-center">
+        <input type="submit" value="Submit"
+            class="bg-[#80142a] text-white w-200 cursor-pointer hover:bg-[#aa233e] transition-all mb-5 p-3 rounded text-2xl hover:font-bold">
+    </div>
+</div>
